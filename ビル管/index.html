@@ -414,6 +414,8 @@ function mock(part,st){
   if(!st){window.gtag && window.gtag('event','quiz_start',analyticsParams(list,'mock',part));}
 }
 home();
+// 道場のトップから「#ten」付きで開いたときは、ランダム10問をすぐ始める(印は消すので、読み直しでは始まらない)。途中の問題があるときは、消さないよう「続きから再開」が見えるホームで止める
+if(location.hash==='#ten'){history.replaceState(null,'',location.pathname+location.search);if(!loadSess())$.querySelector('[data-m="rand"]').click();}
 </script>
 <script src="../本の案内.js" defer></script></body>
 </html>
