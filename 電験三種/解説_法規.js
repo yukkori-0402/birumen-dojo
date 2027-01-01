@@ -1418,5 +1418,1793 @@ window.SUBJECT_EXPLANATIONS["法規"] = {
     "verifiedAt": "2026-10-23",
     "verificationMethod": "出題基準日2024-04-01時点の版と現行版の原文を取得し、該当部分を比較して変更なしを確認。空欄・数値・誤答の理由を照合し、計算は解き直して一致。",
     "reviewNote": "出題基準日（2024-04-01）時点と現行の原文で、この問題に関わる部分は同じでした。採点は公式正答のままです。"
+  },
+  "20240818-houki-1": {
+    "checked": true,
+    "explanation": "正答は(2)。技術基準に適合するよう「維持」し、他設備に「磁気」的な障害を与えず、不適合時には使用の「一時停止」を命じられる。「設置」だけでは設置後の管理を表せず、「熱」「禁止」も条文の語句と違う。覚える組合せは維持・磁気・一時停止。",
+    "sources": [
+      {
+        "title": "令和6年度 上期 法規・公式問題 問1",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 39・40条（2024-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170_20240401_505AC0000000044"
+      },
+      {
+        "title": "e-Gov 39・40条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170_20261202_508AC0000000068"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読み、e-Gov API v2の改正履歴から2024-04-01と2027-01-01の施行版を選び、該当条文を取得して照合。公式正答PDF法規欄及びデータanswer+1と一致を確認。",
+    "reviewNote": "出題基準日2024-04-01と現行で、この解答の根拠となる規定は同じ。採点は公式正答のままです。"
+  },
+  "20240818-houki-2": {
+    "checked": true,
+    "explanation": "正答は(4)。6600Vの需要設備で高圧電動機が壊れただけでは、主要電気工作物の破損事故の報告対象にならない。この区分の需要設備は電圧10000V以上。第三者物件の損傷、感電による入院、建屋半焼の電気火災、3000V以上の自家用設備から他者への供給支障は別の報告対象。落雷でも速報まで不要とはならない。",
+    "sources": [
+      {
+        "title": "令和6年度 上期 法規・公式問題 問2",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 3条（2024-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000400054_20240401_506M60000400021"
+      },
+      {
+        "title": "e-Gov 3条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000400054_20251120_507M60000400074"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読み、e-Gov API v2の改正履歴から2024-04-01と2027-01-01の施行版を選び、該当条文を取得して照合。公式正答PDF法規欄及びデータanswer+1と一致を確認。",
+    "reviewNote": "出題基準日2024-04-01と現行で、この解答の根拠となる規定は同じ。採点は公式正答のままです。"
+  },
+  "20240818-houki-3": {
+    "checked": true,
+    "explanation": "正答は(3)。光ファイバケーブルは保護「被覆」で保護した伝送媒体。線路にはケーブルと、それを「支持」又は保蔵する工作物を含むが、造営物の屋内又は「屋側」のものは除く。被覆・支持・屋側を組で覚える。「屋外」全体や「屋上」を除外する定義ではない。",
+    "sources": [
+      {
+        "title": "令和6年度 上期 法規・公式問題 問3",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 1条14・15号（2024-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      },
+      {
+        "title": "e-Gov 1条14・15号（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読み、e-Gov API v2の改正履歴から2024-04-01と2027-01-01の施行版を選び、該当条文を取得して照合。公式正答PDF法規欄及びデータanswer+1と一致を確認。",
+    "reviewNote": "出題基準日2024-04-01と現行で、この解答の根拠となる規定は同じ。採点は公式正答のままです。"
+  },
+  "20240818-houki-4": {
+    "checked": true,
+    "explanation": "正答は(3)。工場内でも「高圧用」と表示するだけでは人の接触を防げないため誤り。工場内で省略できるのは、さく等の高さと充電部までの距離の和を5m以上にする条件及び危険表示であり、さく等の接触防止は必要。取扱者以外が入れない屋内や、充電部を露出させない接地済み金属箱などは別の施設方法として認められる。",
+    "sources": [
+      {
+        "title": "令和6年度 上期 法規・公式問題 問4",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省・電技解釈21条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20240818-houki-5": {
+    "checked": true,
+    "explanation": "正答は(3)。現在は2項の対象表記が「小規模発電設備」になっているが、問われた語句・数値は同じ。停止措置の対象は「回転速度」の著しい上昇と「制御装置」の機能低下。雷撃対策は最高部の「地表」からの高さが20mを超える設備に必要となるのが原則で、ロータ最低部から測るのではない。発電電圧・圧油装置・強風という組合せは該当しない。",
+    "sources": [
+      {
+        "title": "令和6年度 上期 法規・公式問題 問5",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 5条（2024-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400053_20230320_504M60000400096"
+      },
+      {
+        "title": "e-Gov 5条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400053_20241001_506M60000400031"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読み、e-Gov API v2の改正履歴から2024-04-01と2027-01-01の施行版を選び、該当条文を取得して照合。公式正答PDF法規欄及びデータanswer+1と一致を確認。",
+    "reviewNote": "出題後の改正で、5条2項の対象は「小規模発電設備」に変わりました。問われた語句と20mは同じです。"
+  },
+  "20240818-houki-6": {
+    "checked": true,
+    "explanation": "正答は(4)。硬銅線は直径5mm以上又は引張強さ8.01kN以上で、別の使用可能な電線は「引下げ用」高圧絶縁電線。道路・鉄道等を横断しない等の条件下では高さを地表上3.5m以上にでき、ケーブル以外は電線の「下方」に危険表示をする。5mm・引下げ・3.5m・下方を組で覚える。",
+    "sources": [
+      {
+        "title": "令和6年度 上期 法規・公式問題 問6",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省・電技解釈117条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20240818-houki-7": {
+    "checked": true,
+    "explanation": "正答は(5)。発電電圧の異常は過電圧・不足電圧リレー、系統側の短絡は不足電圧リレー、系統側の地絡は地絡過電圧リレーで検出する。系統停止後も発電設備だけが運転する「単独運転」には周波数リレーや単独運転検出装置等を使う。地絡過電圧と電流差動、単独運転と逆充電を取り違えない。",
+    "sources": [
+      {
+        "title": "令和6年度 上期 法規・公式問題 問7",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省・電技解釈229条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20240818-houki-8": {
+    "checked": true,
+    "explanation": "正答は(3)。測定するのは電線相互間と「電路」―大地間で、開閉器又は「過電流遮断器」で区切る。使用電圧300V以下は、対地電圧150V以下なら0.1MΩ、その他は0.2MΩ。使用電圧300V超は0.4MΩ以上。使用電圧の300Vと対地電圧の150Vを別々に判定し、400Vを境界にしない。",
+    "sources": [
+      {
+        "title": "令和6年度 上期 法規・公式問題 問8",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 58条（2024-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      },
+      {
+        "title": "e-Gov 58条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読み、e-Gov API v2の改正履歴から2024-04-01と2027-01-01の施行版を選び、該当条文を取得して照合。公式正答PDF法規欄及びデータanswer+1と一致を確認。",
+    "reviewNote": "出題基準日2024-04-01と現行で、この解答の根拠となる規定は同じ。採点は公式正答のままです。"
+  },
+  "20240818-houki-9": {
+    "checked": true,
+    "explanation": "正答は(4)。一般の場所では「充電部分が露出しない」ようにし、電線の接続点には「張力」がかからないようにする。屋外の器具は「損傷を受ける」おそれがあれば堅ろうな防護装置を設ける。引っ張る力を接続点で受けないことが要点で、異常電圧の有無に置き換えない。",
+    "sources": [
+      {
+        "title": "令和6年度 上期 法規・公式問題 問9",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省・電技解釈150条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20240818-houki-10": {
+    "checked": true,
+    "explanation": "正答は(1)。短絡電流は負荷開閉器Bの遮断能力を超えるため、SOGの過電流ロックでBを開かせず、まず変電所の遮断器Aが開く。無電圧になった後でBが開き、事故区間を切り離してからAが再閉路する。覚える順序はA開放→B開放→A再閉路。Bが先に短絡電流を遮断するのではない。",
+    "sources": [
+      {
+        "title": "令和6年度 上期 法規・公式問題 問10",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_a01.pdf"
+      },
+      {
+        "title": "戸上電機製作所・開閉器およびSOG制御装置 取扱説明書",
+        "url": "https://www.togami-elec.co.jp/document/catalogs/102t.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読み、SOGの動作順序を保存済みメーカー取扱説明書1-1と照合。公式正答PDF法規欄及びデータanswer+1と一致を確認。"
+  },
+  "20240818-houki-11(a)": {
+    "checked": true,
+    "explanation": "正答は(3)。三相の近似電圧降下はΔV＝(P/V)(R＋Xtanφ)。力率0.8よりtanφ＝0.6/0.8＝0.75。ΔV＝(8000000/20000)×(3＋5×0.75)＝2700V。送り出し電圧は20＋2.7＝22.7kV。Pは三相合計なので、さらに3倍しない。",
+    "sources": [
+      {
+        "title": "令和6年度 上期 法規・公式問題 問11(a)",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読み、式に代入して再計算。公式正答PDF法規欄及びデータanswer+1と一致を確認。"
+  },
+  "20240818-houki-11(b)": {
+    "checked": true,
+    "explanation": "正答は(2)。Pと受電電圧が同じなら、電圧降下はR＋Xtanφに比例する。改善後tanφ＝√(1－0.95²)/0.95＝0.3287。比率＝(3＋5×0.3287)/(3＋5×0.75)×100＝68.8%。力率の比0.8/0.95だけでは、抵抗分とリアクタンス分の違いを表せない。",
+    "sources": [
+      {
+        "title": "令和6年度 上期 法規・公式問題 問11(b)",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読み、式に代入して再計算。公式正答PDF法規欄及びデータanswer+1と一致を確認。"
+  },
+  "20240818-houki-12(a)": {
+    "checked": true,
+    "explanation": "正答は(5)。リアクトルとコンデンサの電圧は逆向きなので、電源電圧V＝VC－VL＝VC(1－0.06)。VC＝6600/0.94＝7021V。直列リアクトルがあるとコンデンサ端子電圧は電源電圧より高くなり、6600×0.94とはしない。",
+    "sources": [
+      {
+        "title": "令和6年度 上期 法規・公式問題 問12(a)",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読み、式に代入して再計算。公式正答PDF法規欄及びデータanswer+1と一致を確認。"
+  },
+  "20240818-houki-12(b)": {
+    "checked": true,
+    "explanation": "正答は(3)。改善に必要な設備全体の進み無効電力はQ＝P(tanφ1－tanφ2)。tanφ1＝0.8/0.6＝4/3、tanφ2＝0.6/0.8＝0.75より、Q＝300×(4/3－0.75)＝175kvar。リアクトルがコンデンサ無効電力の6%を消費するため0.94QC＝175、QC＝186kvar。175kvarは設備全体の値で、コンデンサ単体の容量ではない。",
+    "sources": [
+      {
+        "title": "令和6年度 上期 法規・公式問題 問12(b)",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読み、式に代入して再計算。公式正答PDF法規欄及びデータanswer+1と一致を確認。"
+  },
+  "20240818-houki-13(a)": {
+    "checked": true,
+    "explanation": "正答は(4)。混触時の高圧側遮断が0.8秒なので、1秒以下の場合のB種接地抵抗上限600/Igを使う。上限＝600/5＝120Ω、その1/3だからRB＝40Ω。通常の150/Igや、1秒を超え2秒以下の場合の300/Igを使わない。",
+    "sources": [
+      {
+        "title": "令和6年度 上期 法規・公式問題 問13(a)",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省・電技解釈17条2項・17-1表（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20240818-houki-13(b)": {
+    "checked": true,
+    "explanation": "正答は(5)。B種接地40Ωと、D種接地RDに並列となる人体6000Ωを考える。人体電流IH＝100RD/[40×6000＋(40＋6000)RD]。IH≦0.01Aを解くと39.6RD≦2400、RD≦60.6Ωで、最も近いのは60Ω。RDだけに100Vがかかるとして100/RDを計算しない。",
+    "sources": [
+      {
+        "title": "令和6年度 上期 法規・公式問題 問13(b)",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240818_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省・電技解釈17条を用いた回路計算（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20240324-houki-1": {
+    "checked": true,
+    "explanation": "正答は(4)。保安規程に定めるのは、管理者の「職務及び組織」、従事者への「保安教育」、保安のための「巡視、点検」及び検査、非常時の「措置」、保安の「記録」。誰が担当し、どう教育・点検・対応・記録するかを定める。勤務体制・届出という組合せではない。",
+    "sources": [
+      {
+        "title": "令和5年度 下期 法規 公式問題・問1",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 50条3項（2023-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/407M50000400077_20230401_505M60000400014"
+      },
+      {
+        "title": "e-Gov 50条3項（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/407M50000400077_20261202_508M60000400086"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2023-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2023-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20240324-houki-2": {
+    "checked": true,
+    "explanation": "正答は(3)。登録電気工事業者は、経済産業大臣又は都道府県知事の「登録」を受けた者。通知電気工事業者は、「電気工事士法」でいう自家用電気工作物だけの工事を営む者で、開始の通知をする。工事を行う資格を定める電気工事士法と、事業者の登録等を定める電気工事業法を区別する。許可や承認ではない。",
+    "sources": [
+      {
+        "title": "令和5年度 下期 法規 公式問題・問2",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 2・3・17条の2（2023-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/345AC1000000096_20230320_504AC0000000074"
+      },
+      {
+        "title": "e-Gov 2・3・17条の2（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/345AC1000000096_20250601_504AC0000000068"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2023-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2023-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20240324-houki-3": {
+    "checked": true,
+    "explanation": "正答は(4)。電路は大地から「絶縁」するのが原則。ただし「混触」で高電圧が侵入する危険等を避けるための「接地」は例外として認められる。絶縁は不要な電流を通さないこと、接地は異常時の危険を減らすため大地につなぐこと。電路を常に大地から離隔するという規定ではない。",
+    "sources": [
+      {
+        "title": "令和5年度 下期 法規 公式問題・問3",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 5条（2023-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      },
+      {
+        "title": "e-Gov 5条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2023-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2023-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20240324-houki-4": {
+    "checked": true,
+    "explanation": "正答は(2)。工場内でも表示だけでは高圧機器への接触を防止できず誤り。さく等による接触防止は必要で、工場内で省略できるのは高さと距離の和5m以上という条件と危険表示。取扱者以外が入れない屋内や、充電部が露出しない接地済み金属箱などは別の認められた施設方法。",
+    "sources": [
+      {
+        "title": "令和5年度 下期 法規 公式問題・問4",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 21条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20240324-houki-5": {
+    "checked": true,
+    "explanation": "正答は(2)。他の電線等と「接近」又は交差するときは、故障時の「アーク放電」で損傷させないようにする。ただし感電・火災のおそれがなく、他の電線等の管理者の承諾を得た場合は例外。内部で作業できる地中電線路には防火措置が必要。接触してから対策する、という規定ではない。",
+    "sources": [
+      {
+        "title": "令和5年度 下期 法規 公式問題・問5",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 30・47条（2023-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      },
+      {
+        "title": "e-Gov 30・47条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2023-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2023-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20240324-houki-6": {
+    "checked": true,
+    "explanation": "正答は(1)。足場金具は地表上1.8m以上が原則。1.8m未満にできるのは、内部格納式、昇塔防止装置、さく等で立入防止、人が容易に立ち入れない山地等の場合。監視装置を置くだけでは登ること自体を防げず、この例外に含まれない。",
+    "sources": [
+      {
+        "title": "令和5年度 下期 法規 公式問題・問6",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 53条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20240324-houki-7": {
+    "checked": true,
+    "explanation": "正答は(2)。自立運転は系統から切り離して設置者の構内負荷だけに供給する状態。単独運転は、系統電源が切れた配電線にも発電設備が有効電力を供給する状態。逆潮流は構内から系統への有効電力の流れで、逆充電とは違う。能動方式は自ら変動を与えて検出し、受動方式は自然に生じた変化を検出する。",
+    "sources": [
+      {
+        "title": "令和5年度 下期 法規 公式問題・問7",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 220条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20240324-houki-8": {
+    "checked": true,
+    "explanation": "正答は(4)。電気さくは原則禁止で、農地等で獣の侵入・家畜の脱出を防ぎ、感電又は火災のおそれがないようにする等の条件下で認められる。「危険」の表示を設け、30V以上の電源を使い人が容易に立ち入る場所なら、感度15mA以下・0.1秒以下の漏電遮断器を使う。100V以上や10mAという組合せではない。",
+    "sources": [
+      {
+        "title": "令和5年度 下期 法規 公式問題・問8",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 省令74条・解釈192条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20240324-houki-9": {
+    "checked": true,
+    "explanation": "正答は(1)。支持点間は2m以下とするので正しい。ダクト相互の接続を造営材の貫通部に設けてはならず、開口部を上向きにもできない。長さ5mで人が触れる場所ではD種接地だけでなく地絡時の自動遮断も必要。ダクトは造営材に固定する。開口部は原則下向き、条件付きで横向きと覚える。",
+    "sources": [
+      {
+        "title": "令和5年度 下期 法規 公式問題・問9",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 165条3項（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20240324-houki-10": {
+    "checked": true,
+    "explanation": "正答は(4)。変流器の基本関係はN1I1≒N2I2、電流比I1/I2≒N2/N1で、巻数比で定まる。二次抵抗で変流比を変えて測る装置ではないため(4)が誤り。ただし実機では計器や配線の負担が大きいと誤差が増えるので定格負担を守る。通電中の二次開放は高電圧を生むため禁止し、計器交換は二次を短絡して行う。",
+    "sources": [
+      {
+        "title": "令和5年度 下期 法規 公式問題・問10",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_a01.pdf"
+      },
+      {
+        "title": "三菱電機 CTカタログ",
+        "url": "https://www.mitsubishielectric.co.jp/dl/fa/document/catalog/pmd/ym-c-y-0765/y0765a1704.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。巻数比の原理と保存済みメーカー原本の負担・誤差を照合。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20240324-houki-11(a)": {
+    "checked": true,
+    "explanation": "正答は(4)。中性点非接地の一線完全地絡電流はIg＝3ωCV相。C＝C1＋C2、ω＝2πf、V相＝V/√3を代入するとIg＝2√3πfV(C1＋C2)。両側の対地静電容量は並列に加わるので足し算であり、二乗和の平方根や積の平方根ではない。",
+    "sources": [
+      {
+        "title": "令和5年度 下期 法規 公式問題・問11(a)",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20240324-houki-11(b)": {
+    "checked": true,
+    "explanation": "正答は(2)。需要家側の検出電流はIg×C2/(C1＋C2)＝2√3πfVC2。数値は2√3×π×60×6600×0.02×10⁻⁶＝0.0862A＝86mA。全体のC1ではなく、零相変流器の負荷側にあるC2が流す電流を求める。構外の地絡でもこの電流が流れるため、不要な動作に注意する。",
+    "sources": [
+      {
+        "title": "令和5年度 下期 法規 公式問題・問11(b)",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20240324-houki-12(a)": {
+    "checked": true,
+    "explanation": "正答は(5)。コンデンサ電圧VCとリアクトル電圧VLは逆向きなので6600＝VC－VL＝0.94VC。VC＝6600/0.94＝7021V。リアクトルの6%を加えるだけの6600×1.06では、求める電圧を基準にした6%にならない。",
+    "sources": [
+      {
+        "title": "令和5年度 下期 法規 公式問題・問12(a)",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20240324-houki-12(b)": {
+    "checked": true,
+    "explanation": "正答は(3)。負荷の無効電力は改善前300×(0.8/0.6)＝400kvar、改善後300×(0.6/0.8)＝225kvar。設備全体は175kvarの進みが必要。直列リアクトルが6%を消費するため、コンデンサ単体QC＝175/(1－0.06)＝186kvar。175kvarとコンデンサ容量を混同しない。",
+    "sources": [
+      {
+        "title": "令和5年度 下期 法規 公式問題・問12(b)",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20240324-houki-13(a)": {
+    "checked": true,
+    "explanation": "正答は(5)。電気事業法39条の相手は一般送配電事業者等。報告規則の供給支障事故は、系統につながる3000V以上の自家用電気工作物によるものが対象。図では責任分界点の需要家側にある事故点2又は3が該当し、系統側の事故点1ではない。6000Vを境界にしない。",
+    "sources": [
+      {
+        "title": "令和5年度 下期 法規 公式問題・問13(a)",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 電気事業法39条・報告規則3条（2023-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000400054_20230401_505M60000400014"
+      },
+      {
+        "title": "e-Gov 電気事業法39条・報告規則3条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000400054_20251120_507M60000400074"
+      },
+      {
+        "title": "e-Gov 電気事業法39条・報告規則3条（2023-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170_20230401_504AC0000000046"
+      },
+      {
+        "title": "e-Gov 電気事業法39条・報告規則3条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170_20261202_508AC0000000068"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2023-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2023-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20240324-houki-13(b)": {
+    "checked": true,
+    "explanation": "正答は(4)。事故直近の遮断器だけを先に動かす関係を保護協調という。Bは上流Aより短時間で動く必要があり、過電流は曲線2、地絡は曲線4。地絡の向きを判別するには地絡方向継電器を使う。グラフは同じ電流で下側の曲線ほど早い、と読めばよい。距離を判別する継電器とは区別する。",
+    "sources": [
+      {
+        "title": "令和5年度 下期 法規 公式問題・問13(b)",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20240324_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20230820-houki-1": {
+    "checked": true,
+    "explanation": "正答は(4)。a～cは全て適切。設置者は原則として免状を持つ者から主任技術者を選任し、主任技術者は誠実に保安監督を行い、従事者は保安のための指示に従う。設置者・主任技術者・従事者それぞれの義務を分けて覚える。免状のない者を選べる許可制度などの例外は、原則の記述を誤りにはしない。",
+    "sources": [
+      {
+        "title": "令和5年度 上期 法規 公式問題・問1",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 43条1・4・5項（2023-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170_20230401_504AC0000000046"
+      },
+      {
+        "title": "e-Gov 43条1・4・5項（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170_20261202_508AC0000000068"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2023-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2023-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20230820-houki-2": {
+    "checked": true,
+    "explanation": "正答は(4)。電気火災の原因例は漏電・短絡・せん絡（絶縁物の表面などを伝う放電）。破損事故は機能低下等で直ちに運転停止等が必要となるもの、供給支障事故は誤操作又は操作しないこと等で他の使用者への供給が止まるもの。感電負傷の報告基準は病院等への入院で、外来治療だけとは区別する。",
+    "sources": [
+      {
+        "title": "令和5年度 上期 法規 公式問題・問2",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 1条2項・3条（2023-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000400054_20230401_505M60000400014"
+      },
+      {
+        "title": "e-Gov 1条2項・3条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000400054_20251120_507M60000400074"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2023-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2023-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20230820-houki-3": {
+    "checked": true,
+    "explanation": "正答は(5)。「電路」の必要な箇所に過電流遮断器を設け、「過熱焼損」から電線・機器を守り、「火災」を防ぐ。過電流では発熱がI²Rに比例して増えるため、電流を切って温度の上がりすぎを防ぐ。幹線や配線だけに対象を限定したり、漏電保護の役割と混同したりしない。",
+    "sources": [
+      {
+        "title": "令和5年度 上期 法規 公式問題・問3",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 14条（2023-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      },
+      {
+        "title": "e-Gov 14条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2023-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2023-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20230820-houki-4": {
+    "checked": true,
+    "explanation": "正答は(1)。太陽電池モジュールのこの耐電圧試験は、最大使用電圧の1.5倍の直流又は1倍の交流を、充電部―大地間に10分間加える。計算した試験電圧が500V未満なら500Vとする。覚える組合せは交流1倍・下限500V・10分間。交流1.1倍や1分間ではない。",
+    "sources": [
+      {
+        "title": "令和5年度 上期 法規 公式問題・問4",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 16条5項（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20230820-houki-5": {
+    "checked": true,
+    "explanation": "正答は(3)。支持物は電線の引張荷重、10分間平均風速40m/sの風圧荷重、地理条件や気象の変化等に耐える構造とする。人家が多く連なる場所で施設場所を考慮する場合は、その風圧荷重の1/2を用いることができる。風速を半分にするのではなく荷重を半分にする。",
+    "sources": [
+      {
+        "title": "令和5年度 上期 法規 公式問題・問5",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 32条（2023-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      },
+      {
+        "title": "e-Gov 32条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2023-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2023-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20230820-houki-6": {
+    "checked": true,
+    "explanation": "正答は(1)。基本の離隔は低圧―高圧0.15m、低圧又は高圧―特別高圧0.3m。堅ろうな耐火性隔壁でもよい。不燃性の被覆・管による例外は「いずれか」の電線に施せばよく、自消性のある難燃性の被覆・管による例外は「それぞれ」の電線に必要。0.1m等の別条件の緩和と混同しない。",
+    "sources": [
+      {
+        "title": "令和5年度 上期 法規 公式問題・問6",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 125条1項（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20230820-houki-7": {
+    "checked": true,
+    "explanation": "正答は(1)。単相3線式で負荷の不平衡により中性線が過電流になる場合、負荷と分散型電源の並列点より系統側に3極とも過電流を検出する遮断器を設ける。逆変換装置を使わない低圧連系は原則逆潮流なし。高圧連系で逆向き潮流を原則禁止する場所は配電用変電所の配電用変圧器で、各需要家の引込口ではない。",
+    "sources": [
+      {
+        "title": "令和5年度 上期 法規 公式問題・問7",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 226・228条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20230820-houki-8": {
+    "checked": true,
+    "explanation": "正答は(5)。一般の配線に裸電線を使わないのが原則で、電線の強度と絶縁性能は施設場所の状況と電圧に応じて選ぶ。特別高圧の配線では接触電線の使用も禁止。裸電線は絶縁被覆がない電線、接触電線は接触して集電する電線であり、二つを逆にしない。",
+    "sources": [
+      {
+        "title": "令和5年度 上期 法規 公式問題・問8",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 57条（2023-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      },
+      {
+        "title": "e-Gov 57条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2023-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2023-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20230820-houki-9": {
+    "checked": true,
+    "explanation": "正答は(2)。住宅と同じ建物内でも、住宅以外へ供給する屋内配線の対地電圧を400V以下にできるという記述は誤り。この例外の上限は300Vで、人が触れない隠ぺい場所に合成樹脂管・金属管・ケーブル工事で施設する。住宅は原則150V以下。太陽電池・蓄電池の直流450V以下は、それぞれの条件付き例外なので別に覚える。",
+    "sources": [
+      {
+        "title": "令和5年度 上期 法規 公式問題・問9",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 143条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20230820-houki-10": {
+    "checked": true,
+    "explanation": "正答は(3)。9時20分以降の電力は、その他の負荷10kWとファンn台を止めるので310－10－5.5n。30分平均＝[310×20＋(300－5.5n)×10]/30＜300よりn＞40/11＝3.64。したがって最低4台。平均電力は電力量÷時間で求め、残り10分だけの電力を300kW未満にして済ませない。",
+    "sources": [
+      {
+        "title": "令和5年度 上期 法規 公式問題・問10",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20230820-houki-11(a)": {
+    "checked": true,
+    "explanation": "正答は(3)。需要率＝合成最大需要電力/設備容量合計×100。合成需要は時間帯順に700・500・600・700kWなので最大700kW。設備容量は400＋700＝1100kW。需要率＝700/1100×100＝63.6%。各工場の最大200＋600＝800kWをそのまま合成最大にしない。",
+    "sources": [
+      {
+        "title": "令和5年度 上期 法規 公式問題・問11(a)",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20230820-houki-11(b)": {
+    "checked": true,
+    "explanation": "正答は(4)。総合負荷率＝合成平均電力/合成最大電力×100。1日の電力量は(700＋500＋600＋700)×6＝15000kWh。平均15000/24＝625kW、最大700kWなので625/700×100＝89.3%。分母を設備容量1100kWにすると設備利用率になり、負荷率ではない。",
+    "sources": [
+      {
+        "title": "令和5年度 上期 法規 公式問題・問11(b)",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20230820-houki-12(a)": {
+    "checked": true,
+    "explanation": "正答は(4)。混触時の高圧側遮断時間が1.3秒なので「1秒を超え2秒以下」のB種接地抵抗上限300/Igを使う。Ig＝5AからRB≦300/5＝60Ω。1秒以下の600/Ig、遮断装置による緩和を使わない150/Igと区別する。",
+    "sources": [
+      {
+        "title": "令和5年度 上期 法規 公式問題・問12(a)",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 17条2項・17-1表（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20230820-houki-12(b)": {
+    "checked": true,
+    "explanation": "正答は(1)。一端接地の三相3線回路では、接地相以外の2相の対地電圧は各200Vで、容量電流は位相が60°ずれる。合成電流はIB≒√3ωCV＝√3×2π×50×0.1×10⁻⁶×200＝0.0109A≒11mA。RB＝10Ωによる補正はこの条件ではごく小さい。3相とも200/√3Vとして電流を相殺しない。",
+    "sources": [
+      {
+        "title": "令和5年度 上期 法規 公式問題・問12(b)",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20230820-houki-13(a)": {
+    "checked": true,
+    "explanation": "正答は(3)。低温季に最大風圧を生じる氷雪の多い海岸地では、甲種と乙種の大きい方を採る。甲種＝980×0.015×1＝14.7N、乙種＝(980/2)×(0.015＋2×0.006)×1＝13.23N。よって14.7N。被氷の6mmは片側の厚さなので直径には12mmを加える。",
+    "sources": [
+      {
+        "title": "令和5年度 上期 法規 公式問題・問13(a)",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 58条・58-2表（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20230820-houki-13(b)": {
+    "checked": true,
+    "explanation": "正答は(2)。仕上り外径をd mmとすると、甲種は980d/1000、乙種は490(d＋12)/1000。乙種が甲種以上になる条件は490(d＋12)≧980d、すなわちd≦12mm。したがって最大12mm。被氷の厚さ6mmを直径に一度だけ加えない。",
+    "sources": [
+      {
+        "title": "令和5年度 上期 法規 公式問題・問13(b)",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230820_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 58条・風圧荷重の比較（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20230326-houki-1": {
+    "checked": true,
+    "explanation": "正答は(2)。境界は接続最大電力の合計200万kW超で、沖縄は10万kW超。該当する大規模な発電事業者等は、保安規程の「定期的な点検及び必要な改善」も定める。管理者の職務・組織や、長期停止時の保全方法は小規模側でも定めるので、この区分だけの項目ではない。",
+    "sources": [
+      {
+        "title": "令和4年度 下期 法規 公式問題・問1",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 48条の2・50条2・3項（2022-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/407M50000400077_20220401_504M60000400039"
+      },
+      {
+        "title": "e-Gov 48条の2・50条2・3項（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/407M50000400077_20261202_508M60000400086"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2022-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2022-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20230326-houki-2": {
+    "checked": true,
+    "explanation": "正答は(4)。電気浴器は電技省令77条に施設条件がある。船舶・航空機・自動車に設置される設問の設備は電気事業法の電気工作物から除かれ、乾電池式EMSも30V未満で30V以上の設備と電気的につながらないものなら除外される。「電気を使う物は全て電技の対象」とはしない。",
+    "sources": [
+      {
+        "title": "令和4年度 下期 法規 公式問題・問2",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 77条（2022-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20220401_504M60000400024"
+      },
+      {
+        "title": "e-Gov 77条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      },
+      {
+        "title": "電気事業法2条18号・適用範囲（2022-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170_20220401_502AC0000000049"
+      },
+      {
+        "title": "電気事業法2条18号・適用範囲（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170_20261202_508AC0000000068"
+      },
+      {
+        "title": "電気事業法施行令1条・30V未満等の除外（2022-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/340CO0000000206_20220401_504CO0000000037"
+      },
+      {
+        "title": "電気事業法施行令1条・30V未満等の除外（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/340CO0000000206_20261202_508CO0000000363"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2022-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2022-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20230326-houki-3": {
+    "checked": true,
+    "explanation": "正答は(5)。高圧・特別高圧機器は「取扱者」以外が容易に触れないようにする。動作時に「アーク」を生じる開閉器等は木材など「可燃性」の物から離し、「耐火性」の物で間を隔離すれば例外となる。燃えにくい難燃性と、火に耐えて隔離する耐火性は同じ語句ではない。",
+    "sources": [
+      {
+        "title": "令和4年度 下期 法規 公式問題・問3",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 9条（2022-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20220401_504M60000400024"
+      },
+      {
+        "title": "e-Gov 9条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2022-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2022-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20230326-houki-4": {
+    "checked": true,
+    "explanation": "正答は(2)。架空電線等は「接触」又は「誘導作用」による感電を防ぐ高さとする。低圧・高圧架空電線が通常の車両道路を横断する場合、原則の高さは路面上6m以上。車の少ない道路等についての別条件を、この設問の道路に当てはめて5mとしない。",
+    "sources": [
+      {
+        "title": "令和4年度 下期 法規 公式問題・問4",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 省令25条・解釈68条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20230326-houki-5": {
+    "checked": true,
+    "explanation": "正答は(4)。低圧は高圧の「下」にし、別個の「腕金類」で支持する方法では、原則0.5m以上離す。高圧側がケーブルなら0.3m以上離す方法もある。同一支持物に施設する条件なので、別個の支持物にするという語句は合わない。覚える組合せは下・別腕金・0.5m・ケーブル0.3m。",
+    "sources": [
+      {
+        "title": "令和4年度 下期 法規 公式問題・問5",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 80条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20230326-houki-6": {
+    "checked": true,
+    "explanation": "正答は(1)。高圧屋内配線は、乾燥・展開場所のがいし引き工事又はケーブル工事。ケーブルの防護用金属管は原則A種接地で、接触防護措置があればD種にできる場合がある。他の屋内電線等との離隔は15cm以上、がいし引きの低圧裸電線とは30cm以上。隔壁や管の条件は耐火性であり、難燃性とはしない。",
+    "sources": [
+      {
+        "title": "令和4年度 下期 法規 公式問題・問6",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 168条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20230326-houki-7": {
+    "checked": true,
+    "explanation": "正答は(1)。金属ダクト内の電線は絶縁被覆を含む断面積合計が内部断面積の20%以下、制御回路等だけなら50%以下。ダクト相互は電気的にも完全に接続する。接地の区分は使用電圧300V以下がD種、300V超がC種で、接触防護措置による例外がある。管工事等の32%・48%と混同しない。",
+    "sources": [
+      {
+        "title": "令和4年度 下期 法規 公式問題・問7",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 162条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20230326-houki-8": {
+    "checked": true,
+    "explanation": "正答は(4)。直流流出を防ぐ変圧器の省略条件は、直流検出時に交流出力を「停止」することに加え、直流側が非接地式、又は高周波変圧器を使うこと。出力の抑制だけではない。限流装置の設置が不要となる例外は、低圧系統に逆変換装置で連系する場合。",
+    "sources": [
+      {
+        "title": "令和4年度 下期 法規 公式問題・問8",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 221・222条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20230326-houki-9": {
+    "checked": true,
+    "explanation": "正答は(3)。設問の順序はMCCBを全て開放→VCB開放→PAS開放→DS開放。負荷電流は遮断器で先に切り、負荷電流を切れない断路器DSを後から開く。検電・放電後、作業対象を守るためDSの電源側に短絡接地する。接地位置は図の全停電作業範囲に対応する。この設問例を異なる設備の操作票へそのまま転用しない。",
+    "sources": [
+      {
+        "title": "令和4年度 下期 法規 公式問題・問9",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_a01.pdf"
+      },
+      {
+        "title": "労働安全衛生規則339条（2022-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/347M50002000032_20220401_503M60000100040"
+      },
+      {
+        "title": "労働安全衛生規則339条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/347M50002000032_20270101_507M60000100120"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定の2枚の画像の単線図と選択肢を読み、遮断器・断路器の役割から操作順序を解答。e-Gov API v2で労働安全衛生規則339条の2022-04-01施行版と2027-01-01施行版を取得し、検電・放電・短絡接地・通電禁止措置の規定が同じであることを比較。個々の機器順序・接地位置は設問の図によって判断。公式正答PDF法規欄及びデータanswer+1と一致を確認。",
+    "reviewNote": "339条の停電作業の措置は出題基準日2022-04-01と現行で同じ。DSの電源側という位置及び機器の順序は、この設問図の全停電作業の例に対する解答であり、339条が全設備に一律にこの順序を定めるという意味ではない。採点は公式正答のままです。"
+  },
+  "20230326-houki-10": {
+    "checked": true,
+    "explanation": "正答は(3)。毎年度届け出るのは「供給計画」で、需要の見通し、設備の新増設等を含む。広域的な協調の目的は電気の「安定供給」。隣接地域への融通を担う例は一般送配電事業者間の協調となる。需要計画・経営見通し・コスト低減に置き換えず、供給計画・需要・新増設・安定供給を組で覚える。",
+    "sources": [
+      {
+        "title": "令和4年度 下期 法規 公式問題・問10",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 28・29条（2022-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170_20220401_502AC0000000049"
+      },
+      {
+        "title": "e-Gov 28・29条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170_20261202_508AC0000000068"
+      },
+      {
+        "title": "電気事業法施行規則46条・供給計画（2022-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/407M50000400077_20220401_504M60000400039"
+      },
+      {
+        "title": "電気事業法施行規則46条・供給計画（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/407M50000400077_20261202_508M60000400086"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2022-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2022-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20230326-houki-11(a)": {
+    "checked": true,
+    "explanation": "正答は(4)。安全率＝電線の引張強さ/実際の張力。高圧架空の硬銅線・耐熱銅合金線は2.2以上、その他の電線は2.5以上が基本。この設問は硬銅線なのでR＝2.2。数値だけ覚えず、電線の材質と組にする。",
+    "sources": [
+      {
+        "title": "令和4年度 下期 法規 公式問題・問11(a)",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 66条・66-1表（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20230326-houki-11(b)": {
+    "checked": true,
+    "explanation": "正答は(1)。安全率R＝引張強さT/許容張力なので、許容引張荷重はT/R。弛度D≒WS²/(8H)は張力Hが大きいほど小さくなるため、許される最大のH＝T/Rを使う。T×Rでは安全率が逆になる。(a)のとおり、硬銅線ならR＝2.2。",
+    "sources": [
+      {
+        "title": "令和4年度 下期 法規 公式問題・問11(b)",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 66条に基づく安全率・弛度計算（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20230326-houki-12(a)": {
+    "checked": true,
+    "explanation": "正答は(5)。設問で与えられた達成率140%より、150＋WC40＝1250/1.40＝892.86W。WC40＝742.86W。負荷損は電流比の2乗に比例するので、定格負荷損＝742.86/0.4²＝4642.86W≒4640W。40%での損失を0.4で割らない。1250Wはこの問題の与条件を使う。",
+    "sources": [
+      {
+        "title": "令和4年度 下期 法規 公式問題・問12(a)",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20230326-houki-12(b)": {
+    "checked": true,
+    "explanation": "正答は(3)。皮相電力は300/0.8＝375kVA、定格500kVAに対する負荷率は0.75。更新前W1＝500＋6700×0.75²＝4268.75W。更新後W2＝150＋4642.86×0.75²＝2761.61W。比率＝W2/W1×100＝64.7%≒65%。負荷率を300/500とせず、力率を含めて求める。",
+    "sources": [
+      {
+        "title": "令和4年度 下期 法規 公式問題・問12(b)",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20230326-houki-13(a)": {
+    "checked": true,
+    "explanation": "正答は(1)。抵抗RGを外すと対称三相なので中性点対地電圧は0となり、開放電圧Vab＝ER。電源を短絡して端子から見ると3個のCが並列で、Zab＝1/(j3ωC)。よってIG＝ER/[RG＋1/(j3ωC)]＝j3ωCER/(1＋j3ωCRG)。相電圧ERを線間電圧√3ERに置き換えない。",
+    "sources": [
+      {
+        "title": "令和4年度 下期 法規 公式問題・問13(a)",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20230326-houki-13(b)": {
+    "checked": true,
+    "explanation": "正答は(1)。R相の対地電圧はRGIGなので、中性点電圧V0＝－ER＋RGIG。(a)のIGを代入するとV0＝－ER/(1＋j3ωCRG)。RG→0の完全地絡ではV0→－ERとなり、R相対地電圧が0になることでも符号を確認できる。",
+    "sources": [
+      {
+        "title": "令和4年度 下期 法規 公式問題・問13(b)",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20230326_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20220821-houki-1": {
+    "checked": true,
+    "explanation": "正答は(4)。一般用の適合調査を行うのは電線路維持運用者で、登録調査機関へ委託できる。自家用は設置者が保安規程を定め、原則使用開始前に届け出る。大臣が求められるのは報告又は資料の提出。調査機関への委託と、主任技術者の選任を同じ制度にしない。",
+    "sources": [
+      {
+        "title": "令和4年度 上期 法規 公式問題・問1",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 39・42・43・57・57条の2・106条（2022-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170_20220401_502AC0000000049"
+      },
+      {
+        "title": "e-Gov 39・42・43・57・57条の2・106条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170_20261202_508AC0000000068"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2022-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2022-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20220821-houki-2": {
+    "checked": true,
+    "explanation": "正答は(1)。現在は対象が「事業用電気工作物（小規模事業用電気工作物を除く。）」へ広がっている。出題当時の空欄は、発電事業・電子計算機・一般送配電事業で(1)。設備運転を管理するコンピュータの対策を通じ、人身・物損・電力供給への重大な支障を防ぐ規定。制御装置全般や小売電気事業を入れる組合せではない。",
+    "sources": [
+      {
+        "title": "令和4年度 上期 法規 公式問題・問2",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 15条の2（2022-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20220401_504M60000400024"
+      },
+      {
+        "title": "e-Gov 15条の2（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2022-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題後の改正で、対象が電気事業用から事業用電気工作物（小規模事業用を除く。）へ広がりました。採点は出題当時の公式正答のままです。"
+  },
+  "20220821-houki-3": {
+    "checked": true,
+    "explanation": "正答は(3)。VT・LA内蔵PASでは、避雷器LAの接地線もつながるため、D種接地70Ωだけでは不適切。LAは原則A種接地（原則10Ω以下）が必要。PAS制御装置の100V外箱のD種接地と、避雷器・高圧機器のA種接地を区別する。高圧架空電線路のLAには規定による接地抵抗の例外もあるが、この記述はD種のみなので合わない。",
+    "sources": [
+      {
+        "title": "令和4年度 上期 法規 公式問題・問3",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 17・29・37条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20220821-houki-4": {
+    "checked": true,
+    "explanation": "正答は(3)。高圧屋側電線路のケーブルは接触防護措置が必要。地表上2.3mで手を伸ばしても触れないという条件だけでは、高圧の接触防護措置を満たさず誤り。屋外で高さによる接触防護措置とするには地表上2.5m以上とし、通行場所から手を伸ばしても触れない範囲に施設する。展開場所・ケーブル使用・垂直支持間隔6m以下・防護金属部のA種接地は認められた条件。",
+    "sources": [
+      {
+        "title": "令和4年度 上期 法規 公式問題・問4",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 1条（接触防護措置）・111条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20220821-houki-5": {
+    "checked": true,
+    "explanation": "正答は(2)。接近状態は他の工作物の「上方又は側方」で判定する。第1次は水平距離3m以上かつ支持物の高さ相当以内で、電線切断・支持物倒壊等により接触のおそれがある状態。第2次は水平距離3m未満。第2次のほうが近いと覚え、2mや単なる振動に置き換えない。",
+    "sources": [
+      {
+        "title": "令和4年度 上期 法規 公式問題・問5",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 49条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20220821-houki-6": {
+    "checked": true,
+    "explanation": "正答は(5)。対象は電気使用場所の電気機械器具又は接触電線で、発生する電波・高周波電流等が、無線設備へ継続的かつ重大な障害を与えないようにする。空欄は接触電線・電波・継続的。一時的な障害という組合せや、対象を屋内配線だけにする組合せではない。",
+    "sources": [
+      {
+        "title": "令和4年度 上期 法規 公式問題・問6",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 67条（2022-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20220401_504M60000400024"
+      },
+      {
+        "title": "e-Gov 67条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2022-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2022-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20220821-houki-7": {
+    "checked": true,
+    "explanation": "正答は(5)。絶縁変圧器は一次使用電圧300V以下・二次使用電圧150V以下。二次30V以下では混触防止板にA種接地し、二次電路自体は非接地とする。配線は金属管工事。30V超では地絡時の自動遮断も必要。「対地電圧」や「二次電路を接地」という組合せにしない。",
+    "sources": [
+      {
+        "title": "令和4年度 上期 法規 公式問題・問7",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_a01.pdf"
+      },
+      {
+        "title": "経産省 電技解釈 187条（令和7年11月20日改正版）",
+        "url": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "問題画像から独立に解答し公式正答と一致。Claudeが電技解釈の令和7年11月20日改正版の該当条文を読み、解説の語句・数値と照合(2027-01-01)。2024年4月版・2025年4月版とも機械で比較。",
+    "reviewNote": "電技解釈の令和7年11月20日改正版で、この解説の根拠になる規定を確認しました。採点は公式正答のままです。"
+  },
+  "20220821-houki-8": {
+    "checked": true,
+    "explanation": "正答は(5)。負荷を「遮断」したときは抵抗する負荷が失われて回転が上がるため、その最大速度に耐える構造とする。運転中は損傷を与える「振動」を防ぎ、通常想定する最大風速でも意図せず「起動」しないようにする。負荷遮断・振動・起動を組で覚える。「停止しない」ではない。",
+    "sources": [
+      {
+        "title": "令和4年度 上期 法規 公式問題・問8",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 4条（2022-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400053_20170401_429M60000400032"
+      },
+      {
+        "title": "e-Gov 4条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400053_20241001_506M60000400031"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2022-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2022-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20220821-houki-9": {
+    "checked": true,
+    "explanation": "正答は(5)。広域機関は業務規程に基づき「会員」に融通や設備共用等を指示できる。経済産業大臣は安定供給確保のため「電気事業者」に供給命令等を出せる。特定自家用設置者への制度は勧告であり、ここで問う命令の相手とは違う。業務規程と保安規程も取り違えない。",
+    "sources": [
+      {
+        "title": "令和4年度 上期 法規 公式問題・問9",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 28条の44・31条（2022-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170_20220401_502AC0000000049"
+      },
+      {
+        "title": "e-Gov 28条の44・31条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170_20261202_508AC0000000068"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2022-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2022-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20220821-houki-10": {
+    "checked": true,
+    "explanation": "正答は(2)。接点が閉じている試験設定時はコイルを短絡しているのでV＝9R。接点が開いた後のコイル電流はI＝9R/√(R²＋10²)。I≧3より81R²≧9(R²＋100)、R≧√12.5＝3.54Ω。選べる2・5・10・15・20Ωのうち最小は5Ω。コイルの10Ωは抵抗ではなく誘導性リアクタンスなので二乗和で合成する。",
+    "sources": [
+      {
+        "title": "令和4年度 上期 法規 公式問題・問10",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20220821-houki-11(a)": {
+    "checked": true,
+    "explanation": "正答は(3)。1線当たりの最大供給電流は50000/210＝238.1A。低圧電線路の漏えい電流は、使用電圧で1線ごとに最大供給電流の1/2000以下とする。3線一括試験では各線の漏えいが加わるので、上限は3×238.1/2000＝0.357A。電気使用場所の0.1MΩの表を電線路に当てはめない。",
+    "sources": [
+      {
+        "title": "令和4年度 上期 法規 公式問題・問11(a)",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 22条（2022-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20220401_504M60000400024"
+      },
+      {
+        "title": "e-Gov 22条（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2022-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2022-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20220821-houki-11(b)": {
+    "checked": true,
+    "explanation": "正答は(3)。1線当たりの漏えい電流上限は(50000/210)/2000＝0.11905A。したがってRmin＝105/0.11905＝882Ωで、選択肢は883Ω。3線一括の電流0.357Aで105Vを割ると並列合成の294Ωとなり、問われた1線当たりの値ではない。",
+    "sources": [
+      {
+        "title": "令和4年度 上期 法規 公式問題・問11(b)",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_a01.pdf"
+      },
+      {
+        "title": "e-Gov 22条に基づく計算（2022-04-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20220401_504M60000400024"
+      },
+      {
+        "title": "e-Gov 22条に基づく計算（2027-01-01施行版）",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000400052_20230320_504M60000400096"
+      }
+    ],
+    "lawStatus": "current-confirmed",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。e-Gov API v2の改正履歴で2022-04-01と2027-01-01の施行版を選び、該当規定を取得・照合。公式正答PDF法規欄・データanswer+1との一致を確認。",
+    "reviewNote": "出題基準日2022-04-01と現行で解答に必要な規定は同じ。採点は公式正答のままです。"
+  },
+  "20220821-houki-12(a)": {
+    "checked": true,
+    "explanation": "正答は(3)。需要率＝最大需要電力/設備容量なので最大需要は800×0.70＝560kW。力率0.9より必要な変圧器容量は560/0.9＝622.2kVA。100kVA機は6台では足りず、端数を切り上げて7台。kWのまま100で割らない。",
+    "sources": [
+      {
+        "title": "令和4年度 上期 法規 公式問題・問12(a)",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20220821-houki-12(b)": {
+    "checked": true,
+    "explanation": "正答は(2)。月負荷率＝平均電力/最大需要電力より平均は560×0.60＝336kW。月間電力量＝336×24×30＝241920kWh＝241.92MWh≒242MWh。負荷率は設備容量800kWに掛けるのではなく、最大需要560kWに掛ける。",
+    "sources": [
+      {
+        "title": "令和4年度 上期 法規 公式問題・問12(b)",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20220821-houki-13(a)": {
+    "checked": true,
+    "explanation": "正答は(3)。貯水量は流入量と使用量の差を時間で積分して求める。発電しない12時間に自然流量10m³/sを全て貯めるため、必要容量は10×12×3600＝432000m³。発電中に流入も続くので、発電に使う水の全量を貯水容量にはしない。",
+    "sources": [
+      {
+        "title": "令和4年度 上期 法規 公式問題・問13(a)",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
+  },
+  "20220821-houki-13(b)": {
+    "checked": true,
+    "explanation": "正答は(2)。1日で水を使い切るので、流入と使用の体積は等しく、10×24＝10×2＋Qp×10からQp＝22m³/s。発電機出力はP＝9.8QHη水車η発電機＝9.8×22×80×0.90×0.95＝14747kW≒14700kW。効率は二つとも掛ける。",
+    "sources": [
+      {
+        "title": "令和4年度 上期 法規 公式問題・問13(b)",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_q04.pdf"
+      },
+      {
+        "title": "電気技術者試験センター・公式正答（法規欄）",
+        "url": "https://www.shiken.or.jp/chief/upload/20220821_ch_third_a01.pdf"
+      }
+    ],
+    "lawStatus": "calculation",
+    "verifiedAt": "2027-01-01",
+    "verificationMethod": "指定画像の本文・選択肢・図を読んで独立に解答。式の計算又は図の関係を確認。公式正答PDF法規欄・データanswer+1との一致を確認。"
   }
 };
